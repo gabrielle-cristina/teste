@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1759255093 source:c:\users\gabri\onedrive\documents\unb\3∫ semestre\tp1 - t…cnicas de programa«√o 1\laborat”rios\nova pasta\laboratorio1\dominios.cpp
+	"dominios.hpp"
+
+1759254991 c:\users\gabri\onedrive\documents\unb\3∫ semestre\tp1 - t…cnicas de programa«√o 1\laborat”rios\nova pasta\laboratorio1\dominios.hpp
+
+1759255588 source:c:\users\gabri\onedrive\documents\unb\3∫ semestre\tp1 - t…cnicas de programa«√o 1\laborat”rios\nova pasta\laboratorio1\main.cpp
+	<iostream>
+	"dominios.hpp"
+
